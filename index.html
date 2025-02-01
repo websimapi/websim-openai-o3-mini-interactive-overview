@@ -1,0 +1,72 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI o3-mini Interactive Overview</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>OpenAI o3-mini</h1>
+    <p>Fast, powerful, and optimized for STEM reasoning</p>
+  </header>
+  
+  <nav>
+    <button class="tab-button active" data-category="math">Competition Math</button>
+    <button class="tab-button" data-category="science">PhD-level Science</button>
+    <button class="tab-button" data-category="coding">Competition Coding</button>
+    <button class="tab-button" data-category="swe">Software Engineering</button>
+  </nav>
+
+  <main>
+    <section id="overview">
+      <h2>Overview</h2>
+      <p>
+        OpenAI o3-mini is our newest, most cost-efficient reasoning model, optimized for STEM tasks.
+        It offers exceptional capabilities in science, math, and coding—all while maintaining low cost and latency.
+        Built upon the success of o1-mini, o3-mini introduces flexible reasoning efforts: low, medium, and high.
+      </p>
+      <p>
+        Whether you need fast responses on competitive math, strong reasoning for PhD-level science, or high performance for coding challenges, 
+        o3-mini adapts to your needs. Explore the interactive examples below to see how o3-mini’s performance stacks up against earlier models.
+      </p>
+    </section>
+
+    <section id="interactive">
+      <h2>Interactive Performance Examples</h2>
+      <p>Click on the tabs above to view interactive bar charts comparing model performance across different tasks.</p>
+      <div id="chartContainer">
+        <!-- The interactive chart will be rendered here as an inline SVG -->
+        <svg id="barChart" width="600" height="300">
+          <!-- SVG elements are created dynamically -->
+        </svg>
+      </div>
+      <div id="chartInfo">
+        <p id="infoText">Hover over a bar to see details.</p>
+      </div>
+    </section>
+
+    <section id="detailed">
+      <h2>What’s Next?</h2>
+      <p>
+        OpenAI o3-mini is just the beginning. With support for function calling, structured outputs, and developer messages,
+        we’re setting the stage for more interactive, safe, and powerful AI systems.
+      </p>
+      <p>
+        o3-mini is already available via the Chat Completions API and will soon be accessible across our product suite.
+        Explore further on how the model adapts its reasoning efforts to balance speed with deeper, more meticulously reasoned responses.
+      </p>
+      <p>
+        For coding, STEM research, and logical problem-solving tasks, o3-mini represents the next frontier in AI-driven performance.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 OpenAI. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js" type="module"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
